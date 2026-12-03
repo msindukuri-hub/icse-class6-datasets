@@ -47,6 +47,12 @@ Enriched RAG datasets for ICSE Class 6 subjects. Each subject folder contains a 
 | Physics | `class8/physics/` | 7 | `icse_class8_physics_complete.json` | `icse_class8_physics_enriched_rag.csv` | `icse_class8_physics_rag.csv` |
 | Sanskrit | `class8/sanskrit/` | 12 | `icse_class8_sanskrit_complete.json` | `icse_class8_sanskrit_enriched_rag.csv` | `icse_class8_sanskrit_rag.csv` |
 
+### Class 9 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Biology | `class9/biology/` | 7 | `icse_class9_biology_complete.json` | `icse_class9_biology_enriched_rag.csv` | `icse_class9_biology_rag.csv` |
+
 ## Data Format
 
 Each subject's `complete.json` has the structure:
@@ -253,3 +259,15 @@ Both CSVs share the schema: `chapter, topic, sub_topic, detailed_content, key_co
 | 6 | व्‍याकरण: पर्यायवची-विलोम (Synonyms and Antonyms) | पर्यायवची शब्द, विलोम शब्द, सम-विरुद्ध-अर्थ, शब्द-संपत, उदाहरण-अभ्यास |
 | 7 | व्‍याकरण: करक-वचन (Karaḥ-Vacanam) | करक-भेद (कतृ, कर्म, करण, समपन, अपादन, अधार), वचन (एक, द्वि, बहु), उदाहरण-अभ्यास |
 | 8 | व्‍याकरण: एकशब्द-प्रतिस्थापन (One-word Substitutes) | एकशब्द, प्रतिस्थापन, संक्षिप्त-रूप, शब्द-संपत, उदाहरण-अभ्यास |
+
+## Biology Chapters (ICSE Class 9 Biology, Concise Biology / Selina Publishers)
+
+| # | Chapter Title | Topics Covered |
+|---|---------------|----------------|
+| 1 | Biology - An Introduction | Growth of biology, branches (Botany, Zoology, Microbiology, Genetics, Ecology, Anatomy, Physiology), applied biology, biotechnology, characteristics of living beings, levels of organization, history (Aristotle, Linnaeus, Darwin, Mendel), notable figures and milestones |
+| 2 | Basic Biology (Cell and Tissues) | Cell theory, prokaryotic vs eukaryotic, plant vs animal cell, plasma membrane (fluid mosaic), nucleus, organelles (mitochondria, ribosomes, ER, Golgi, lysosomes, plastids, vacuole, centrosome), diffusion and osmosis, plant tissues (meristematic, permanent, xylem, phloem), animal tissues (epithelial, connective, muscular, nervous) |
+| 3 | Flowering Plants | Structure of bisexual flower, four whorls (calyx, corolla, androecium, gynoecium), complete vs incomplete, self vs cross-pollination, pollination agents (entomophily, anemophily, hydrophily, ornithophily), pollination adaptations, fertilization, double fertilization (syngamy, triple fusion), post-fertilization changes, seed structure (dicot vs monocot), fruit development, placentation, inflorescence |
+| 4 | Plant Physiology | Photosynthesis (light and dark reactions, Calvin cycle, factors), respiration (aerobic, anaerobic, glycolysis, Krebs cycle, ETS, fermentation), germination (epigeal, hypogeal, conditions), transpiration (types, factors, necessity), translocation (pressure flow), stomatal regulation, respiration in roots/stems/leaves |
+| 5 | Diversity in Living Organisms | Classification, taxonomy, binomial nomenclature, five-kingdom system (Monera, Protista, Fungi, Plantae, Animalia), bacteria (shapes, beneficial, harmful), cyanobacteria, protozoa, fungi (yeast, mold, mushroom), plant divisions (Thallophyta, Bryophyta, Pteridophyta, Gymnosperms, Angiosperms), animal phyla (Porifera to Chordata), vertebrate classes (Pisces, Amphibia, Reptilia, Aves, Mammalia), economic importance of bacteria and fungi |
+| 6 | Human Anatomy and Physiology | Nutrition (6 classes of food, balanced diet, deficiency diseases), digestive system (organs, enzymes, absorption, assimilation), skeleton (axial, appendicular, functions), joints (immovable, slightly movable, synovial - hinge, ball and socket, pivot, gliding), skin (epidermis, dermis, hypodermis, derivatives, thermoregulation), respiratory system (organs, breathing mechanism, gas exchange, hemoglobin, respiratory volumes) |
+| 7 | Health and Hygiene | Health (WHO definition), hygiene (personal, public), disease (causes, classification - communicable vs non-communicable), pathogens, modes of transmission, vectors, bacterial diseases (cholera, typhoid, TB, pneumonia, tetanus), viral diseases (cold, flu, AIDS, hepatitis, dengue, rabies, measles, polio), protozoan diseases (malaria, amoebiasis, Kala-azar), immunity (innate, acquired - active, passive), vaccination, antibiotics, HIV transmission and prevention, malaria/dengue prevention, first aid, epidemic/pandemic/endemic |
