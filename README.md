@@ -54,6 +54,7 @@ Enriched RAG datasets for ICSE Class 6 subjects. Each subject folder contains a 
 | Biology | `class9/biology/` | 7 | `icse_class9_biology_complete.json` | `icse_class9_biology_enriched_rag.csv` | `icse_class9_biology_rag.csv` |
 | Chemistry | `class9/chemistry/` | 8 | `icse_class9_chemistry_complete.json` | `icse_class9_chemistry_enriched_rag.csv` | `icse_class9_chemistry_rag.csv` |
 | Computer Applications | `class9/computer_applications/` | 9 | `icse_class9_computer_applications_complete.json` | `icse_class9_computer_applications_enriched_rag.csv` | `icse_class9_computer_applications_rag.csv` |
+| English | `class9/english/` | 16 | `icse_class9_english_complete.json` | `icse_class9_english_enriched_rag.csv` | `icse_class9_english_rag.csv` |
 
 ## Data Format
 
