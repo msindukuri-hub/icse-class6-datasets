@@ -53,6 +53,7 @@ Enriched RAG datasets for ICSE Class 6 subjects. Each subject folder contains a 
 |---------|--------|----------|---------------|------------------|---------|
 | Biology | `class9/biology/` | 7 | `icse_class9_biology_complete.json` | `icse_class9_biology_enriched_rag.csv` | `icse_class9_biology_rag.csv` |
 | Chemistry | `class9/chemistry/` | 8 | `icse_class9_chemistry_complete.json` | `icse_class9_chemistry_enriched_rag.csv` | `icse_class9_chemistry_rag.csv` |
+| Computer Applications | `class9/computer_applications/` | 9 | `icse_class9_computer_applications_complete.json` | `icse_class9_computer_applications_enriched_rag.csv` | `icse_class9_computer_applications_rag.csv` |
 
 ## Data Format
 
@@ -285,3 +286,17 @@ Both CSVs share the schema: `chapter, topic, sub_topic, detailed_content, key_co
 | 6 | Study of the First Element - Hydrogen | Position of hydrogen (dual behavior), occurrence (free/combined), laboratory preparation (Zn + dil H2SO4), industrial preparation (Bosch, electrolysis, steam reforming), physical/chemical properties, reducing action, verification (pop test), hydrogenation, redox reactions (OIL RIG), uses, hydrogen as clean fuel, isotopes (protium, deuterium, tritium), hydrogen bonding |
 | 7 | Study of Gas Laws | Kinetic theory of gases, pressure/volume/temperature, Kelvin scale and absolute zero, STP, Boyle's law (P-V), Charles's law (V-T), Gay-Lussac's law (P-T), combined gas law, ideal gas equation (PV = nRT), Avogadro's law, molar volume (22.4 L at STP), real vs ideal gases, Graham's law of diffusion/effusion, atmospheric pressure, gas law applications |
 | 8 | Atmospheric Pollution | Atmosphere composition and layers, air pollutants (PM, SO2, NOx, CO, CO2, CH4, CFCs, O3), sources (natural/anthropogenic), effects (health, environment), acid rain (formation, effects), greenhouse effect and global warming, ozone layer and depletion (CFCs, chlorine catalysis), smog, indoor air pollution, control measures, AQI, Montreal Protocol, Paris Agreement, carbon footprint |
+
+## Computer Applications Chapters (ICSE Class 9 Computer Applications, Concise / Selina Publishers - Java)
+
+| # | Chapter Title | Topics Covered |
+|---|---------------|----------------|
+| 1 | Introduction to OOP Concepts | Object, class, abstraction, encapsulation, inheritance, polymorphism, message passing, attributes, methods, real-world objects vs classes, OOP principles, advantages of OOP |
+| 2 | Objects and Classes | Class as a blueprint, object as an instance, declaring classes, creating objects (new keyword), dot operator, instance variables, methods, constructor (basic), state and behavior, multiple objects |
+| 3 | Values and Data Types | Primitive types (int, double, float, char, boolean, byte, short, long), non-primitive (String, objects), literals (integer, floating, character, boolean, String), variables, constants (final), type conversion, casting, default values, identifiers, keywords |
+| 4 | Operators in Java | Arithmetic (+, -, *, /, %), relational (==, !=, >, <, >=, <=), logical (&&, ||, !), assignment (=, +=, -=, *=, /=, %=), unary (+, -, ++, --), ternary (?:), increment/decrement (prefix/postfix), operator precedence, associativity, short-circuit evaluation |
+| 5 | Input in Java | Scanner class (java.util), nextInt/nextDouble/next/nextLine/next().charAt(0), creating Scanner object, System.in, newline issue, comments (// and /* */), error types (syntax, runtime, logical), packages and imports, input validation |
+| 6 | Mathematical Library Methods | Math class (java.lang), pow, sqrt, cbrt, ceil, floor, round, abs, max, min, random, Math.PI, Math.E, static methods, type conversion, mathematical expressions, practical applications |
+| 7 | Conditional Constructs | if, if-else, if-else-if ladder, nested if, switch-case, break, default, fall-through, boolean expressions, menu-driven programs, System.exit(0), entry-controlled |
+| 8 | Iterative Constructs | for loop, while loop, do-while loop, entry vs exit controlled, loop control variable, nested loops, break and continue, counter and accumulator, infinite loop, off-by-one error, loop patterns |
+| 9 | Arrays | Declaration and instantiation, indexing (0-based), length property, initialization, traversal, one-dimensional and two-dimensional arrays, default values, linear search, binary search, bubble sort, selection sort, ArrayIndexOutOfBoundsException |
